@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+
+{% block title %}{{ SITENAME }} — {{ SITESUBTITLE }}{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- ============================
+             SIDEBAR (Left Column)
+        ============================ -->
+        <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse border-end min-vh-100">
+            <div class="position-sticky pt-4">
+
+                <div class="text-center px-3 mb-4">
+                    <img src="{{ SITEURL }}/theme/img/profile.jpg"
+                         class="img-fluid rounded-circle shadow-sm mb-3"
+                         alt="Profile photo"
+                         style="max-width: 150px;">
+                    <h3 class="fw-bold">{{ SITENAME }}</h3>
+                    <p class="text-muted">{{ SITESUBTITLE }}</p>
+                </div>
+
+                <h6 class="sidebar-heading px-3 mt-4 mb-2 text-uppercase text-muted">
+                    Navigation
+                </h6>
+                <ul class="nav flex-column mb-4 px-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ SITEURL }}/">Home</a>
+                    </li>
+                    {% for p in pages %}
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ SITEURL }}/{{ p.url }}">{{ p.title }}</a>
+                    </li>
+                    {% endfor %}
+                </ul>
+
+                <h6 class="sidebar-heading px-3 mt-4 mb-2 text-uppercase text-muted">
+                    Contact
+                </h6>
+                <div class="px-3 pb-4">
+                    <p class="small mb-1"><strong>Email:</strong><br> ethan.vo@hotmail.com</p>
+                    <p class="small mb-1"><strong>LinkedIn:</strong><br>
+                        <a href="https://www.linkedin.com/in/ethan-a-vo">linkedin.com/in/ethan-a-vo</a>
+                    </p>
+                    <p class="small mb-1"><strong>GitHub:</strong><br>
+                        <a href="https://github.com/ethanvo">github.com/ethanvo</a>
+                    </p>
+                </div>
+            </div>
+        </nav>
+
+
+        <!-- ============================
+             MAIN CONTENT (Right Column)
+        ============================ -->
+        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-5 py-4">
+
+            <!-- SUMMARY / ABOUT -->
+            <section class="mb-5">
+                <h2 class="fw-bold">Professional Summary</h2>
+                <p class="fs-5">
+                    I am a computational and theoretical chemist specializing in electronic
+                    structure theory, ab initio modeling, and computational spectroscopy.
+                    My work builds high-accuracy, scalable quantum chemistry methods and
+                    applies them to materials, spectroscopy, and catalysis. I aim to bridge
+                    rigorous theory with practical workflows that advance scientific
+                    discovery.
+                </p>
+            </section>
+
+            <!-- EXPERIENCE -->
+            <section class="mb-5">
+                <h2 class="fw-bold">Experience</h2>
+
+                <div class="mt-4">
+                    <h5 class="fw-semibold">Doctoral Researcher — Columbia University</h5>
+                    <p class="text-muted">2020 – 2025</p>
+                    <ul>
+                        <li>Developed periodic EOM-CCSD methods for predicting bandgaps and core-level spectra.</li>
+                        <li>Built scalable workflows in PySCF & QE for correlated electronic structure.</li>
+                        <li>Modeled catalytic interfaces using cluster-based CCSD approaches.</li>
+                    </ul>
+                </div>
+
+                <div class="mt-4">
+                    <h5 class="fw-semibold">Research Assistant — UW Li Group</h5>
+                    <p class="text-muted">2018 – 2020</p>
+                    <ul>
+                        <li>Extended Chronus Quantum with relativistic four-component capabilities.</li>
+                        <li>Developed recursive many-body integral algorithms in C++.</li>
+                    </ul>
+                </div>
+
+                <div class="mt-4">
+                    <h5 class="fw-semibold">Research Assistant — UW Vaughan Group</h5>
+                    <p class="text-muted">2017 – 2018</p>
+                    <ul>
+                        <li>Built polymerization workflows that improved fluorophore stability for expansion microscopy.</li>
+                    </ul>
+                </div>
+
+                <div class="mt-4">
+                    <h5 class="fw-semibold">Research Intern — PNNL</h5>
+                    <p class="text-muted">2015 – 2018</p>
+                    <ul>
+                        <li>Developed atom probe tomography workflows for Ni-rich Li-ion cathodes.</li>
+                        <li>Mapped nanoscale lithium & transition-metal distributions.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section class="mb-5">
+                <h2 class="fw-bold">Skills</h2>
+
+                <div class="row row-cols-1 row-cols-md-2 g-4 mt-2">
+                    <div class="col">
+                        <div class="p-3 border rounded shadow-sm h-100">
+                            <h6 class="fw-bold">Programming</h6>
+                            <p>Python, C, C++, Bash</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-3 border rounded shadow-sm h-100">
+                            <h6 class="fw-bold">Scientific Libraries</h6>
+                            <p>NumPy, SciPy, PyTorch, FFTW, BLAS, LAPACK</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-3 border rounded shadow-sm h-100">
+                            <h6 class="fw-bold">Expertise</h6>
+                            <p>Electronic structure, spectroscopy, optimization, HPC workflows</p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- RECENT POSTS -->
+            <section class="mb-5">
+                <h2 class="fw-bold">Recent Writing</h2>
+
+                <div class="row row-cols-1 row-cols-md-2 g-4 mt-2">
+                    {% for article in articles[:4] %}
+                    <div class="col">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">{{ article.title }}</h5>
+                                <p class="card-text">{{ article.summary | truncate(140) }}</p>
+                                <a href="{{ SITEURL }}/{{ article.url }}" class="btn btn-outline-primary btn-sm">
+                                    Read More
+                                </a>
+                            </div>
+                            <div class="card-footer text-muted">
+                                {{ article.date.strftime("%B %d, %Y") }}
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </section>
+
+        </main>
+    </div>
+</div>
+
+{% endblock %}

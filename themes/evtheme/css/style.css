@@ -1,0 +1,56 @@
+/* ---------------------------------------------
+   COLOR VARIABLES (LIGHT MODE)
+---------------------------------------------- */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #222222;
+    --muted-text: #666666;
+    --border-color: #dddddd;
+
+    --card-bg: #ffffff;
+    --sidebar-bg: #f8f9fa;
+}
+
+/* ---------------------------------------------
+   DARK MODE VARIABLES
+---------------------------------------------- */
+[data-theme="dark"] {
+    --bg-color: #1b1c1e;
+    --text-color: #e6e6e6;
+    --muted-text: #aaaaaa;
+    --border-color: #333333;
+
+    --card-bg: #26272a;
+    --sidebar-bg: #202124;
+}
+
+/* ---------------------------------------------
+   APPLY VARIABLES TO MAIN ELEMENTS
+---------------------------------------------- */
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.sidebar {
+    background-color: var(--sidebar-bg) !important;
+}
+
+.card, .border, .nav, header, footer {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color);
+    border-color: var(--border-color) !important;
+}
+
+.text-muted {
+    color: var(--muted-text) !important;
+}
+
+/* Toggle button styling */
+.theme-toggle-btn {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 1.4rem;
+}

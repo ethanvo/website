@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Ethan's Blog - Review</title><link href="https://ethanvo.com/" rel="alternate"/><link href="https://ethanvo.com/feeds/review.atom.xml" rel="self"/><id>https://ethanvo.com/</id><updated>2025-11-17T17:00:00-05:00</updated><entry><title>About Me</title><link href="https://ethanvo.com/about-me.html" rel="alternate"/><published>2025-11-17T17:00:00-05:00</published><updated>2025-11-17T17:00:00-05:00</updated><author><name>Ethan Vo</name></author><id>tag:ethanvo.com,2025-11-17:/about-me.html</id><summary type="html">&lt;p&gt;I am a computational and theoretical chemist specializing in electronic structure theory, ab initio modeling, and computational spectroscopy. My work focuses on building quantitative, predictive models that capture the physics of molecules, solids, and interfaces—often at the frontier where quantum mechanics meets materials science.&lt;/p&gt;
+&lt;p&gt;I completed my PhD in …&lt;/p&gt;</summary><content type="html">&lt;p&gt;I am a computational and theoretical chemist specializing in electronic structure theory, ab initio modeling, and computational spectroscopy. My work focuses on building quantitative, predictive models that capture the physics of molecules, solids, and interfaces—often at the frontier where quantum mechanics meets materials science.&lt;/p&gt;
+&lt;p&gt;I completed my PhD in Chemical Physics at Columbia University, where I developed high-accuracy correlated electronic structure methods for extended systems, built scalable algorithms for periodic coupled-cluster theory, and applied these tools to problems in spectroscopy, catalysis, and electrochemical interfaces. My research combines rigorous theory, large-scale simulation, and scientific software development to answer questions about how electrons behave in complex environments.&lt;/p&gt;
+&lt;p&gt;Across my projects, I enjoy translating sophisticated quantum models into practical, robust computational tools that accelerate scientific discovery.&lt;/p&gt;
+&lt;p&gt;⸻&lt;/p&gt;
+&lt;p&gt;Research Overview&lt;/p&gt;
+&lt;p&gt;My work spans both methodological development and application-driven computational chemistry, with an emphasis on electronic correlation, spectroscopy, and modeling of catalytically relevant interfaces.&lt;/p&gt;
+&lt;p&gt;Correlated Methods for Periodic Systems&lt;/p&gt;
+&lt;p&gt;At Columbia, I developed and benchmarked periodic equation-of-motion coupled-cluster (EOM-CCSD) methods for predicting excited-state properties and bandgaps of inorganic semiconductors and insulators. By combining finite-size extrapolation schemes, composite corrections, and natural-orbital truncation, I built workflows that achieve sub-0.5 eV accuracy relative to experiment across a diverse test set.&lt;/p&gt;
+&lt;p&gt;I implemented all-electron periodic EOM-CCSD calculations in PySCF to compute K- and L-edge core-level binding energies in solids—achieving ~2 eV agreement with experiment and providing a new benchmark against GW and ADC theories.&lt;/p&gt;
+&lt;p&gt;Cluster-Based Approaches for Interfacial Chemistry&lt;/p&gt;
+&lt;p&gt;I designed a computational strategy that enables high-level coupled-cluster calculations on lithium-metal surfaces, allowing quantitative predictions of ethylene carbonate adsorption and decomposition pathways at battery interfaces. This work established consistency between molecular-cluster CCSD calculations and periodic DFT models, providing new insight into finite-size effects and electronic structure changes at reactive metal surfaces.&lt;/p&gt;
+&lt;p&gt;Electric-Field Effects and Reactivity&lt;/p&gt;
+&lt;p&gt;By performing density functional theory (DFT) simulations of electric-field-driven O–O bond homolysis in peroxyanhydrides, I helped rationalize experimental field-induced catalysis. Through analysis of one-particle density matrices and field-dependent orbital populations, I quantified how external fields reshape electronic structure and reactivity.&lt;/p&gt;
+&lt;p&gt;Machine Learning for Atomistic Simulations&lt;/p&gt;
+&lt;p&gt;I contributed to the development of MACE-MP0-based machine-learning force fields, generating training sets and using ML potentials to accelerate simulations of solvent decomposition at lithium-metal anodes. This work bridges high-level quantum chemistry with scalable data-driven modeling.&lt;/p&gt;
+&lt;p&gt;High-Performance Computing and Software Infrastructure&lt;/p&gt;
+&lt;p&gt;I maintain HPC software environments, develop computational workflows for large-scale simulations, and support new researchers in adopting modern quantum chemistry and materials modeling tools. My experience includes extensive use of PySCF, Quantum ESPRESSO, and custom C/C++ code.
+⸻&lt;/p&gt;
+&lt;p&gt;Professional Experience&lt;/p&gt;
+&lt;p&gt;Columbia University — Doctoral Researcher&lt;/p&gt;
+&lt;p&gt;New York, NY · 2020–2025&lt;/p&gt;
+&lt;p&gt;I pursued advanced research in periodic correlated electronic structure theory, implemented new algorithms in PySCF, and applied ab initio methods to materials and interfacial chemistry. My work ranged from fundamental theory to practical simulation workflows used across the research group.&lt;/p&gt;
+&lt;p&gt;University of Washington — Li Group (Computational Chemistry)&lt;/p&gt;
+&lt;p&gt;Seattle, WA · 2018–2020&lt;/p&gt;
+&lt;p&gt;In the Li Group, I extended the Chronus Quantum C++ codebase by incorporating four-component relativistic electronic structure methods, enabling accurate simulation of heavy-element and spin–orbit coupled systems. I also developed recursive algorithms for many-body integral evaluation, improving numerical stability and scalability.&lt;/p&gt;
+&lt;p&gt;University of Washington — Vaughan Group (Chemical Imaging)&lt;/p&gt;
+&lt;p&gt;Seattle, WA · 2017–2018&lt;/p&gt;
+&lt;p&gt;I developed a thermal-initiated polymerization workflow for expansion microscopy that mitigated fluorophore quenching and preserved isotropic expansion, enabling high-contrast quantitative imaging with reduced dye loading.&lt;/p&gt;
+&lt;p&gt;Pacific Northwest National Laboratory — Research Intern&lt;/p&gt;
+&lt;p&gt;Richland, WA · 2015–2018&lt;/p&gt;
+&lt;p&gt;I worked on atom probe tomography (APT) for nanoscale characterization of Ni-rich lithium-ion battery cathodes. My contributions included identifying factors affecting field evaporation, quantifying stoichiometry variations, and establishing APT as a viable tool for analyzing degradation pathways in NCA materials.&lt;/p&gt;
+&lt;p&gt;⸻&lt;/p&gt;
+&lt;p&gt;Education&lt;/p&gt;
+&lt;p&gt;PhD in Chemical Physics — Columbia University&lt;/p&gt;
+&lt;p&gt;2020–2025
+Thesis: Correlated electronic structure theory for interfacial chemistry and excited states of extended systems.&lt;/p&gt;
+&lt;p&gt;BS in Chemistry — University of Washington&lt;/p&gt;
+&lt;p&gt;2016–2020
+Experience in computational chemistry, microscopy, and scientific programming.&lt;/p&gt;
+&lt;p&gt;BS in Bioengineering — University of Washington&lt;/p&gt;
+&lt;p&gt;2016–2020
+Interdisciplinary foundation in engineering, molecular biology, and systems analysis.&lt;/p&gt;
+&lt;p&gt;⸻&lt;/p&gt;
+&lt;p&gt;Leadership &amp;amp; Outreach&lt;/p&gt;
+&lt;p&gt;Organizer — Physical Chemistry Seminar, Columbia University&lt;/p&gt;
+&lt;p&gt;Coordinated weekly departmental research seminars, managing speaker invitations, logistics, and communication. Ensured consistent and professional seminar execution and promoted diverse research perspectives.&lt;/p&gt;
+&lt;p&gt;Member — CCI Partnership with Teachers College Community School&lt;/p&gt;
+&lt;p&gt;Led hands-on chemistry demonstrations and mentoring sessions for underserved middle-school students in Harlem. Helped students prepare for the New York State Regents Exam and designed accessible, engaging learning activities.&lt;/p&gt;
+&lt;p&gt;President — Phi Lambda Upsilon Honor Society &amp;amp; ACS Student Chapter (UW)&lt;/p&gt;
+&lt;p&gt;Led two major student organizations, orchestrating workshops, symposia, outreach events, and community-building activities. Managed budgeting, partnerships, and strategic initiatives supporting STEM outreach and academic engagement.&lt;/p&gt;
+&lt;p&gt;⸻&lt;/p&gt;
+&lt;p&gt;Skills&lt;/p&gt;
+&lt;p&gt;Programming: C, C++, Python, Bash
+Libraries &amp;amp; Tools: PyTorch, NumPy, SciPy, pandas, matplotlib, FFTW, BLAS, LAPACK
+Expertise: Quantum chemistry, solid-state theory, statistics, optimization, linear algebra, and high-performance computing.&lt;/p&gt;
+&lt;p&gt;⸻&lt;/p&gt;
+&lt;p&gt;Contact
+    •   Email: ethan.vo@hotmail.com
+    •   GitHub: github.com/ethanvo
+    •   LinkedIn: linkedin.com/in/ethan-a-vo
+    •   Website: ethanvo.com&lt;/p&gt;</content><category term="Review"/></entry></feed>

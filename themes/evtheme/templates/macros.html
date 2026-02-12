@@ -1,0 +1,5 @@
+{% macro tag_list(tags) %}
+    {% for tag in tags %}
+        <a href="{{ SITEURL }}/tag/{{ tag.slug }}.html" class="tag">{{ tag }}</a>
+    {% endfor %}
+{% endmacro %}
